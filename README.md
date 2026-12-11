@@ -1,12 +1,11 @@
-# -
-디지털 회로설계.
-# 👋 Hello, I'm Younghoon Song
+# 가천대 C언어 심화
+C언어 심화 실습
 
 \<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Younghoon%20Song&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Digital%20Circuit%20Design%20%7C%20Engineering%20Portfolio&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,100:2563EB\&height=220\&section=header\&text=Younghoon%20Song\&fontSize=45\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=Digital%20Circuit%20Design%20%7C%20Engineering%20Portfolio\&descAlignY=58\&descSize=16)" width="100%" /> \</p>
 
 \<h2 align="center">⚡ Digital Circuit Design\</h2>
 
-\<p align="center">   디지털 회로설계를 공부하고 직접 설계하며 성장하는 엔지니어를 목표로 합니다. \</p>
+\<p align="center">   C언어를 공부하고 직접 설계하며 성장하는 엔지니어를 목표로 합니다.
 
 ---
 

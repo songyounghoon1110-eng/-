@@ -22,7 +22,7 @@
 | **Major** | Semiconductor Design |
 | **Academic Year** | 1st Year |
 | **Interest** | Semiconductor & Digital Circuit Design |
-| **Currently Studying** | C 언어 Programming, Digital logic, Semiconductor Circuit Design |
+| **Currently Studying** | C Programming, Digital logic, Semiconductor Circuit Design |
 
 ---
 

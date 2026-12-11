@@ -1,5 +1,5 @@
-# 가천대 C언어 심화
-C언어 심화 실습
+# songyounghoon
+가천대 반도체설계학과 1학년 재학중인 송영훈입니다
 
 \<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Younghoon%20Song&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Digital%20Circuit%20Design%20%7C%20Engineering%20Portfolio&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,100:2563EB\&height=220\&section=header\&text=Younghoon%20Song\&fontSize=45\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=Digital%20Circuit%20Design%20%7C%20Engineering%20Portfolio\&descAlignY=58\&descSize=16)" width="100%" /> \</p>
 

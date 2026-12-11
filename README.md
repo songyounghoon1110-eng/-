@@ -1,106 +1,72 @@
-# songyounghoon
-가천대 반도체설계학과 1학년 재학중인 송영훈입니다
+# 💻 C LANGUAGE
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=220&section=header&text=Younghoon%20Song&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Digital%20Circuit%20Design%20%7C%20Engineering%20Portfolio&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,100:2563EB\&height=220\&section=header\&text=Younghoon%20Song\&fontSize=45\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=Digital%20Circuit%20Design%20%7C%20Engineering%20Portfolio\&descAlignY=58\&descSize=16)" width="100%" /> \</p>
+<h1 align="center">SONG YOUNGHOON</h1>
 
-\<h2 align="center">⚡ Digital Circuit Design\</h2>
+<h3 align="center">Semiconductor Design Student | Gachon University</h3>
 
-\<p align="center">   C언어를 공부하고 직접 설계하며 성장하는 엔지니어를 목표로 합니다.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=C%20LANGUAGE&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" />
+</p>
 
----
+## 👋 About Me
 
-## 👨‍💻 ABOUT ME
+안녕하세요! 저는 **송영훈**입니다.
 
-- 🎓 관심 분야: Digital Circuit Design
-- 💡 관심 기술: Semiconductor, Digital Logic, Embedded Systems
-- 🔍 학습 방향: 이론 학습 → 회로 설계 → 실습 및 검증
-- 🚀 목표: 실제 문제를 해결할 수 있는 엔지니어
+현재 가천대학교 반도체설계학과에 재학 중인 1학년 학생입니다.
 
----
+반도체와 프로그래밍에 관심을 가지고 있으며,  
+C언어와 디지털 회로 설계를 공부하면서 공학적 사고와 문제 해결 능력을 키워가고 있습니다.
 
-## 🛠️ TECH STACK
+- 🎓 University : Gachon University
+- 🏫 Major : Semiconductor Design
+- 👨‍💻 Name : Song Younghoon
+- 📚 Grade : 1st Year
+- 💻 Currently Studying : C Language
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</p>
+## 📚 My Courses
 
----
+현재 대학에서 다음 과목들을 배우고 있습니다.
 
-## 📂 PROJECTS
+| Course | Description |
+|---|---|
+| 기초공학설계 | Basic Engineering Design |
+| 반도체 회로설계 | Semiconductor Circuit Design |
+| C언어 심화 | Advanced C Language |
+| 디지털 설계 기초 | Fundamentals of Digital Design |
+| 공학 수학 | Engineering Mathematics |
+| 반도체 물리 | Semiconductor Physics |
+| 반도체 산업기술 및 시스템 개론 | Introduction to Semiconductor Industry, Technology & Systems |
 
-### 01. Digital Circuit Design
+## 💻 Programming & Engineering
 
-디지털 논리회로의 원리와 설계 과정을 학습합니다.
+**Currently Learning**
 
-- Logic Gates
-- Boolean Algebra
-- Decoder & Encoder
-- Multiplexer
-- Parity Generator & Checker
-- Latch & Flip-Flop
-- Karnaugh Map
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
-### 02. Hardware & Arduino
+**Areas of Interest**
 
-하드웨어 제어 및 임베디드 시스템 프로젝트를 진행합니다.
+- Semiconductor Design
+- Digital Logic Design
+- Circuit Design
+- C Programming
+- Engineering Problem Solving
 
-- Arduino Uno
-- Temperature Control
-- Sensor Control
-- Motor Control
-- LCD Display
+## 🎯 My Goals
 
----
-
-## 📚 STUDY LOG
-
-| Field                 | Topics                       |
-| :-------------------- | :--------------------------- |
-| Digital Logic         | Boolean Algebra, Logic Gates |
-| Combinational Circuit | Decoder, Encoder, MUX        |
-| Sequential Circuit    | Latch, Flip-Flop             |
-| Circuit Design        | Truth Table, Karnaugh Map    |
-| Embedded Systems      | Arduino, Sensors             |
+- C언어 프로그래밍 실력 향상
+- 디지털 논리회로 설계 능력 향상
+- 반도체 회로 설계 기초 학습
+- 다양한 공학 프로젝트 경험 쌓기
+- 미래 반도체 산업을 이끌 수 있는 엔지니어로 성장하기
 
 ---
 
-## 📊 GITHUB STATS
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=songyounghoon1110-eng&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=songyounghoon1110-eng\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=songyounghoon1110-eng&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=songyounghoon1110-eng\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
----
-
-## 🎯 GOALS
-
-- [ ] 디지털 논리회로 설계 역량 강화
-- [ ] 다양한 회로 설계 프로젝트 진행
-- [ ] 하드웨어 및 임베디드 시스템 이해
-- [ ] 반도체 설계 관련 역량 강화
-- [ ] 프로젝트 결과물 지속적으로 업데이트
-
----
-
-## 📫 CONTACT
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/songyounghoon1110-eng](https://github.com/songyounghoon1110-eng)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<b>Learning · Designing · Building\</b>
-&#x20; \<br/>
-&#x20; Always learning, always growing.
-\</p>
-
+<p align="center">
+  **Thank you for visiting my GitHub!**
+</p>
 \<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:0F172A&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:2563EB,100:0F172A\&height=100\&section=footer)" width="100%"/>
 \</p>

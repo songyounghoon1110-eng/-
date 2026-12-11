@@ -1,12 +1,11 @@
-![SONG YOUNGHOON](https://capsule-render.vercel.app/api?type=waving&color=0:081B33,50:123C69,100:1976D2&height=230&section=header&text=SONG%20YOUNGHOON&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=SEMICONDUCTOR%20DESIGN%20%7C%20DIGITAL%20SYSTEMS%20%7C%20C%20PROGRAMMING&descSize=13&descAlignY=58&animation=fadeIn)
+![YOUNGHOON SONG](https://capsule-render.vercel.app/api?type=waving&color=0:081B33,50:123C69,100:1976D2&height=230&section=header&text=SONG%20YOUNGHOON&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=SEMICONDUCTOR%20DESIGN%20%7C%20DIGITAL%20SYSTEMS%20%7C%20C%20PROGRAMMING&descSize=13&descAlignY=58&animation=fadeIn)
 
-# ENGINEERING PORTFOLIO
 
-안녕하세요! **송영훈(Song Younghoon)**입니다.
+안녕하세요! **송영훈** 입니다.
 
 가천대학교 반도체설계학과 1학년에 재학 중이며, 반도체와 디지털 시스템에 관심을 가지고 공부하고 있습니다.
 
-프로그래밍과 공학의 기초를 배우며 이론을 실제 설계와 구현에 연결하는 엔지니어를 목표로 하고 있습니다.
+프로그래밍과 공학의 기초를 배우며 이론을 실제 설계와 구현에 연결하는 엔지니어를 목표로 노력하고 있습니다.
 
 ![Gachon University](https://img.shields.io/badge/UNIVERSITY-Gachon%20University-004B8D?style=flat-square)
 ![Major](https://img.shields.io/badge/MAJOR-Semiconductor%20Design-1769AA?style=flat-square)
@@ -18,12 +17,12 @@
 
 | Category | Information |
 |:---|:---|
-| **Name** | Song Younghoon (송영훈) |
+| **Name** |  Younghoon Song  |
 | **University** | Gachon University |
 | **Major** | Semiconductor Design |
 | **Academic Year** | 1st Year |
 | **Interest** | Semiconductor & Digital Circuit Design |
-| **Currently Studying** | C 언어 Programming, Digital 회로, 반도체물리 |
+| **Currently Studying** | C 언어 Programming, Digital logic, Semiconductor Circuit Design |
 
 ---
 

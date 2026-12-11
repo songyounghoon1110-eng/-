@@ -83,20 +83,6 @@
 
 ---
 
-## 05. MY VISION
-
-<div align="center">
-
-### FROM LOGIC TO SILICON.
-
-논리회로의 기초부터 반도체 설계까지.
-
-단순히 지식을 배우는 것에 그치지 않고,
-배운 내용을 직접 설계하고 구현하며 성장하는 엔지니어가 되고 싶습니다.
-
-**Learning Today, Engineering Tomorrow.**
-
-### LEARN · DESIGN · BUILD
 
 </div>
 
